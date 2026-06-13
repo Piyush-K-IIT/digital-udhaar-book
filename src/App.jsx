@@ -7,7 +7,7 @@ import DashboardStats from './components/DashboardStats';
 import { ThemeProvider } from './context/ThemeContext';
 import PinLock from './components/PinLock'; // 🔒 Imported the security lock screen
 
-const API_BASE = 'http://localhost:5001/api';
+const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5001/api';
 
 export default function App() {
   const [customers, setCustomers] = useState([]);
