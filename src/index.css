@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f9fafb; /* Matches bg-gray-50 */
+  color: #111827;            /* Matches text-gray-900 */
+}
